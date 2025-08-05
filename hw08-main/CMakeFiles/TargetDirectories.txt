@@ -1,0 +1,3 @@
+/mnt/d/hpc-study/hw08-main/CMakeFiles/main.dir
+/mnt/d/hpc-study/hw08-main/CMakeFiles/edit_cache.dir
+/mnt/d/hpc-study/hw08-main/CMakeFiles/rebuild_cache.dir

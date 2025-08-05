@@ -1,0 +1,6 @@
+/mnt/d/hpc-study/hw01-main/CMakeFiles/main.dir
+/mnt/d/hpc-study/hw01-main/CMakeFiles/edit_cache.dir
+/mnt/d/hpc-study/hw01-main/CMakeFiles/rebuild_cache.dir
+/mnt/d/hpc-study/hw01-main/stbiw/CMakeFiles/stbiw.dir
+/mnt/d/hpc-study/hw01-main/stbiw/CMakeFiles/edit_cache.dir
+/mnt/d/hpc-study/hw01-main/stbiw/CMakeFiles/rebuild_cache.dir

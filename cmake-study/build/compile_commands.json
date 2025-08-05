@@ -1,0 +1,7 @@
+[
+{
+  "directory": "D:/hpc-study/cmake-study/build",
+  "command": "D:\\x86_64-8.1.0-release-win32-seh-rt_v6-rev0\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\Demo.dir\\helloworld.cpp.obj -c D:\\hpc-study\\cmake-study\\helloworld.cpp",
+  "file": "D:/hpc-study/cmake-study/helloworld.cpp"
+}
+]

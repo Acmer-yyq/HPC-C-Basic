@@ -1,0 +1,2 @@
+/usr/bin/ar qc libstbiw.a CMakeFiles/stbiw.dir/mystbiw.cpp.o
+/usr/bin/ranlib libstbiw.a

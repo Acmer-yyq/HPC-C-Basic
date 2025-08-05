@@ -1,0 +1,3 @@
+D:/hpc-study/cmake-study/build/CMakeFiles/Demo.dir
+D:/hpc-study/cmake-study/build/CMakeFiles/edit_cache.dir
+D:/hpc-study/cmake-study/build/CMakeFiles/rebuild_cache.dir
